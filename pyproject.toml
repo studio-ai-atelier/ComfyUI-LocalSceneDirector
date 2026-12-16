@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-localscenedirector"
+version = "0.1.0"
+description = "Local LLM nodes for ComfyUI: a multi-scene JSON director, a scene JSON controller, a prompt enhancer and a slot-filling prompt node, for any OpenAI-compatible local server."
+license = { text = "MIT" }
+requires-python = ">= 3.9"
+dependencies = []
+
+[project.urls]
+Repository = "<repository URL>"
+
+[tool.comfy]
+PublisherId = "aiatelier"
+DisplayName = "ComfyUI Local Scene Director"
+Icon = ""
