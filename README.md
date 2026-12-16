@@ -39,7 +39,7 @@ All nodes are in the category **AI Atelier/Scene**.
 
 ```bash
 cd ComfyUI/custom_nodes
-git clone <repository URL>
+git clone https://github.com/studio-ai-atelier/ComfyUI-LocalSceneDirector
 ```
 
 Then restart ComfyUI.

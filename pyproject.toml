@@ -7,7 +7,7 @@ requires-python = ">= 3.9"
 dependencies = []
 
 [project.urls]
-Repository = "<repository URL>"
+Repository = "https://github.com/studio-ai-atelier/ComfyUI-LocalSceneDirector"
 
 [tool.comfy]
 PublisherId = "aiatelier"
